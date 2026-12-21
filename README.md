@@ -95,7 +95,7 @@ dashboard-kpis-operacionais/
         ├── pagina1_visao_executiva.png
         ├── pagina2_operacao.png
         ├── resultado_bigquery1.png
-        ├── resultado_bigquery2.png
+        ├── resultado_bigquery.png
         └── validacao_sheets.png
 ```
 
@@ -231,7 +231,7 @@ Antes de colocar os dados no painel, conferi o resultado do SQL por outro caminh
 
 ## 📈 O dashboard
 
-🔗 **Acesse:** [COLE AQUI O LINK DO LOOKER STUDIO]
+🔗 **Acesse:** [https://datastudio.google.com/reporting/05242f2d-5714-4a71-946f-9d7ece537d4f]
 
 ### Página 1: Visão executiva
 
